@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Encryptor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>𝗘𝗻𝗰𝗿𝘆𝗽𝘁𝗶𝗼𝗻 𝗔𝗽𝗽</h1>
+    <p>𝙴𝚗𝚌𝚛𝚢𝚙𝚝𝚒𝚘𝚗 𝚊𝚙𝚙 𝚊𝚕𝚕𝚘𝚠𝚜 𝚢𝚘𝚞𝚛 𝚖𝚎𝚜𝚜𝚊𝚐𝚎 𝚝𝚘 𝚋𝚎 𝚑𝚒𝚍𝚍𝚎𝚗</p>
+  </header>
+
+  <div class="container">
+    <label>Original Message:</label>
+    <textarea id="original" placeholder="Type your message to be encrypted!"></textarea>
+
+    <div class="buttons">
+      <button class="encrypt" onclick="encryptMessage()">Encrypt</button>
+      <button class="decrypt" onclick="decryptMessage()">Decrypt</button>
+      <br>
+      <button class="erase" onclick="eraseAll()">Erase all</button>
+    </div>
+
+    <label>Encrypt message:</label>
+    <textarea id="encrypted" readonly></textarea>
+
+    <label>Decrypted Back to Original:</label>
+    <textarea id="decrypted" readonly></textarea>
+  </div>
+
+  <script src="script.js"></script>
+
+  <footer>
+    <p>RJ JAY GASENDO - BSIT 4A</p>
+  </footer>
+</body>
+</html>
